@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riya.exe — Farewell Release</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Segoe UI,Arial,sans-serif;
+background:#0f172a;
+color:#fff;
+line-height:1.7;
+}
+body:before{
+content:"";
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(139,92,246,.18),transparent 30%),
+radial-gradient(circle at 80% 30%,rgba(236,72,153,.15),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(59,130,246,.12),transparent 35%);
+z-index:-1;
+}
+.container{max-width:1100px;margin:auto;padding:24px}
+.hero{
+min-height:100vh;
+display:flex;flex-direction:column;
+justify-content:center;align-items:center;
+text-align:center;
+}
+.hero h1{
+font-size:4rem;
+background:linear-gradient(90deg,#8b5cf6,#ec4899);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+.hero p{max-width:800px;color:#cbd5e1;margin-top:20px}
+.hero-card{
+max-width:850px;
+padding:50px;
+border-radius:30px;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+
+.badge{
+display:inline-block;
+padding:8px 16px;
+border-radius:50px;
+background:rgba(139,92,246,.15);
+color:#c084fc;
+font-size:.8rem;
+letter-spacing:2px;
+margin-bottom:25px;
+}
+
+.version{
+margin-top:15px;
+color:#cbd5e1;
+font-size:1.1rem;
+}
+
+.route{
+margin-top:25px;
+font-size:1.2rem;
+color:#e2e8f0;
+}
+
+.route span{
+margin:0 20px;
+color:#8b5cf6;
+font-size:1.5rem;
+}
+
+.hero-summary{
+margin-top:35px;
+line-height:2;
+color:#cbd5e1;
+font-size:1.15rem;
+}
+
+.scroll-indicator{
+margin-top:40px;
+color:#94a3b8;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(8px);}
+}
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+padding:28px;border-radius:22px;
+margin:24px 0;
+}
+h2{color:#f9a8d4;margin-bottom:18px}
+.commit{
+border-left:3px solid #8b5cf6;
+padding-left:18px;margin-bottom:18px;
+}
+.code{
+background:#020617;
+padding:18px;
+border-radius:12px;
+font-family:Consolas,monospace;
+overflow:auto;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:14px;
+}
+.item{
+background:rgba(255,255,255,.04);
+padding:16px;border-radius:12px;
+}
+button{
+border:none;
+padding:16px 30px;
+border-radius:999px;
+cursor:pointer;
+background:linear-gradient(90deg,#8b5cf6,#ec4899);
+color:white;font-size:1rem;
+}
+#final{display:none;margin-top:24px}
+.footer{text-align:center;padding:40px;color:#94a3b8}
+@media(max-width:700px){.hero h1{font-size:2.6rem}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<section class="hero">
+<h1>RIYA.EXE 🚀</h1>
+<p>
+Version 3.0 Successfully Released
+<div class="route">
+📍 Mumbai
+<span>→</span>
+📍 Noida
+</div>
+
+<p class="hero-summary">
+Almost 3 years of code reviews,
+production fixes,
+emergency calls,
+endless gossip sessions
+and a friendship that outlasted the project itself.
+</p>
+
+</div>
+
+
+
+</p>
+
+
+</section>
+
+<div class="card">
+<h2>📜 Friendship Commit History</h2>
+
+<div class="commit"><b>commit v1.0</b><br>
+Joined project • Confused about everything • Learning corporate survival
+</div>
+
+<div class="commit"><b>commit v1.5</b><br>
+Learning emails • Learning code reviews • Helping each other daily
+</div>
+
+<div class="commit"><b>commit v2.0</b><br>
+Survived deadlines • Survived seniors • Survived production issues
+</div>
+
+<div class="commit"><b>commit v2.5</b><br>
+Unlocked unlimited gossip sessions • Became each other's support system
+</div>
+
+<div class="commit"><b>commit v3.0</b><br>
+Trust level: Maximum • Friendship status: Stable • Ready for next deployment
+</div>
+</div>
+
+<div class="card">
+<h2>💜 Core Memories</h2>
+
+<p><b>Constructive Criticism 😄</b><br>
+Back in the early days under Niladri, one phrase became legendary:
+"Constructive Criticism". What was supposed to be serious somehow became something we laughed about again and again.</p>
+<br>
+
+<p><b>March Production Issue 🔥</b><br>
+One production issue. Maximum stress. Endless discussions. At the time it felt huge. Today it's one of those stories that became part of the journey.</p>
+<br>
+
+<p><b>Perfect Timing 😂</b><br>
+Your work was handed over. Your final week arrived. Then suddenly another production issue appeared. It genuinely felt like the universe wanted to give you one last challenge before leaving. Thankfully this time we could mostly laugh about it.</p>
+</div>
+
+<div class="card">
+<h2>✨ Things I'll Miss</h2>
+<div class="grid">
+<div class="item">Emergency calls during urgent situations</div>
+<div class="item">"Can you review this once?"</div>
+<div class="item">Discussing code changes</div>
+<div class="item">Figuring out email responses together</div>
+<div class="item">Random gossip breaks</div>
+<div class="item">Having someone who genuinely understood</div>
+</div>
+</div>
+
+<div class="card">
+<h2>💻 Developer Reality</h2>
+<div class="code">
+const teammate = {
+  helpful: true,
+  supportive: true,
+  friend: true
+};
+
+project.remove(teammate);
+
+// ERROR:
+// Dependency still required.
+</div>
+</div>
+
+<div class="card" style="text-align:center">
+<h2>🚀 Deploy Final Message</h2>
+<button onclick="deploy()">Deploy</button>
+
+<div id="final">
+<div class="code">
+✓ Build Successful
+✓ Almost 3 Years of Memories Bundled
+✓ Friendship Compiled
+✓ Support Archived
+✓ Distance Ignored
+✓ Future Loaded
+</div>
+
+<p style="text-align:left;margin-top:20px">
+Dear Riya,
+<br><br>
+We joined this project as strangers.
+Somewhere between confusing emails, code reviews, production incidents, meetings, urgent calls and countless conversations, you became one of the most important people in my professional life.
+<br><br>
+What made our friendship special was that it was never limited to work.
+You were the person I could reach out to when I was stuck, stressed, confused, or simply wanted to talk.
+<br><br>
+When our offshore team wasn't physically around us, we became each other's support system.
+<br><br>
+I have seen you grow from a fresher figuring things out into a confident professional, and I genuinely feel proud of everything you've achieved.
+<br><br>
+Thank you for every conversation, every laugh, every code discussion, every piece of advice, and every moment of support.
+<br><br>
+The repository may be changing.
+But this friendship isn't getting deprecated anytime soon.
+<br><br>
+<i>"Some journeys end. Some simply continue on a different path."</i>
+<br><br>
+Thank you for being one of the best parts of mine. I am proud of you. I am happy for you. And I will miss you more than you know. 
+<br><br>
+❤️ Vaishnavi
+</p>
+</div>
+</div>
+
+<div class="footer">
+Made with gratitude, memories, code reviews, production issues and lots of gossip sessions ❤️
+</div>
+
+</div>
+
+<script>
+function deploy(){
+ document.getElementById('final').style.display='block';
+ document.getElementById('final').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
